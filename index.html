@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class 10 Science Premium Notes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-light" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Class 10 Science Notes home">
+        <span class="brand-mark">10</span>
+        <span>Science Notes</span>
+      </a>
+      <a class="nav-contact" href="#notes">Buy Notes</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Class 10 PDF Notes</p>
+          <h1>Premium Science Notes</h1>
+          <p class="hero-subtitle">Physics, Chemistry aur Biology ka complete exam-ready PDF bundle.</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#notes">Buy Notes</a>
+            <a class="ghost-btn" href="#proof">View Proof</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/thumbnail.jpg" alt="Class 10 notes thumbnail" />
+          <div class="image-fallback">
+            <span>Thumbnail</span>
+            <small>assets/thumbnail.jpg</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="owner-strip" aria-label="Owner profile">
+        <div class="owner-photo">
+          <img src="assets/photo.jpg" alt="Owner profile photo" />
+          <div class="image-fallback">
+            <span>Photo</span>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">Trusted Student Notes</p>
+          <h2>Board exam ke liye short, clear aur ready notes.</h2>
+        </div>
+      </section>
+
+      <section class="pdf-lock-section" id="lockedPdf">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Locked PDF Preview</p>
+            <h2>Payment ke baad notes unlock honge</h2>
+          </div>
+          <span class="lock-pill" id="lockStatus">Locked</span>
+        </div>
+
+        <div class="pdf-stage is-locked" id="pdfStage">
+          <div class="pdf-pages" aria-label="Locked PDF preview">
+            <img src="assets/notes/biology-1.png" alt="Biology notes page preview" />
+            <img src="assets/notes/chemistry-1.png" alt="Chemistry notes page preview" />
+            <img src="assets/notes/physics-1.png" alt="Physics notes page preview" />
+            <img src="assets/notes/biology-2.png" alt="Biology notes page preview" />
+            <img src="assets/notes/chemistry-2.png" alt="Chemistry notes page preview" />
+            <img src="assets/notes/physics-2.png" alt="Physics notes page preview" />
+          </div>
+          <div class="lock-overlay" id="lockOverlay">
+            <div class="lock-icon" aria-hidden="true">LOCK</div>
+            <strong>PDF Locked</strong>
+            <span>Payment screenshot verify hone ke baad open hoga</span>
+          </div>
+          <div class="fake-alert" id="fakeAlert" role="alert">
+            Fake screenshot detected
+          </div>
+        </div>
+      </section>
+
+      <section class="notes-section" id="notes">
+        <div class="section-head">
+          <p class="eyebrow">Complete Bundle</p>
+          <h2>All Science Notes</h2>
+        </div>
+
+        <article class="bundle-card" data-subject="Physics + Chemistry + Biology" data-price="49">
+          <div class="bundle-copy">
+            <div class="subject-icons" aria-hidden="true">
+              <span class="subject-icon phy">P</span>
+              <span class="subject-icon chem">C</span>
+              <span class="subject-icon bio">B</span>
+            </div>
+            <h3>Physics + Chemistry + Biology</h3>
+            <p>3 subjects ke handwritten topper notes, ek hi PDF bundle me.</p>
+          </div>
+          <div class="bundle-action">
+            <span>Only</span>
+            <strong>Rs 49</strong>
+            <button class="buy-btn" id="bundleBuyBtn" type="button">Buy Complete PDF</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="proof-section" id="proof">
+        <div class="proof-copy">
+          <p class="eyebrow">Proof</p>
+          <h2>Result / Marksheet</h2>
+          <p class="section-copy">High School Examination 2024 ka verified result proof.</p>
+          <div class="result-details" aria-label="Marksheet details">
+            <div>
+              <span>Name</span>
+              <strong>Ravi</strong>
+            </div>
+            <div>
+              <span>Science</span>
+              <strong>90 / 100</strong>
+            </div>
+            <div>
+              <span>English</span>
+              <strong>92 / 100</strong>
+            </div>
+            <div>
+              <span>Result</span>
+              <strong>Passed</strong>
+            </div>
+          </div>
+        </div>
+        <div class="proof-image">
+          <img src="assets/marksheet.jpg" alt="Marksheet proof" />
+          <div class="image-fallback">
+            <span>Marksheet</span>
+            <small>assets/marksheet.jpg</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="history-section" aria-label="Recent student orders">
+        <div class="section-head">
+          <p class="eyebrow">Orders</p>
+          <h2>Recent Student Orders</h2>
+        </div>
+        <div class="history-lock" id="historyLock">
+          <label for="historyPassword">Password</label>
+          <div class="history-form">
+            <input id="historyPassword" type="password" placeholder="Enter password" autocomplete="current-password" />
+            <button id="unlockHistory" type="button">Check History</button>
+          </div>
+          <p id="historyError" class="history-error"></p>
+        </div>
+        <div class="history-list is-locked" id="historyList"></div>
+      </section>
+    </main>
+
+    <div class="modal" id="paymentModal" aria-hidden="true">
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="close-btn" id="closeModal" type="button" aria-label="Close payment popup">x</button>
+        <p class="eyebrow">Google Pay / UPI</p>
+        <h2 id="modalTitle">Complete Payment</h2>
+        <p class="pay-line"><span id="selectedSubject">Science Bundle</span> PDF - <strong id="selectedPrice">Rs 49</strong></p>
+
+        <div class="student-fields">
+          <label>
+            Student Name
+            <input id="studentName" type="text" placeholder="Apna naam likhein" autocomplete="name" />
+          </label>
+          <label>
+            Mobile Number
+            <input id="studentPhone" type="tel" placeholder="Apna number likhein" autocomplete="tel" inputmode="numeric" />
+          </label>
+          <label>
+            Screenshot Amount
+            <input id="paymentAmount" type="number" min="49" step="1" placeholder="49 ya usse zyada" inputmode="numeric" />
+          </label>
+        </div>
+
+        <div class="qr-box">
+          <img src="assets/qr-code.jpg" alt="Payment QR code" />
+          <div class="image-fallback">
+            <span>QR Code</span>
+            <small>assets/qr-code.jpg</small>
+          </div>
+        </div>
+
+        <label class="upload-box" for="paymentScreenshot">
+          <span>Upload Google Pay screenshot</span>
+          <small>Google Pay success screenshot upload karein. Amount 49 ya usse zyada hona chahiye; date/time change ho sakta hai.</small>
+          <input id="paymentScreenshot" type="file" accept="image/*" />
+        </label>
+
+        <p class="form-msg" id="formMsg"></p>
+        <p class="success-msg" id="successMsg">Payment screenshot received. PDF unlocked. WhatsApp group join karein.</p>
+        <a class="whatsapp-btn" id="whatsAppBtn" href="#" target="_blank" rel="noreferrer">Join WhatsApp Group</a>
+      </div>
+    </div>
+
+    <script src="script.js?v=paymentcheck2"></script>
+  </body>
+</html>
